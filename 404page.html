@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>404 | Page Not Found</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      background: radial-gradient(circle at top, #0a1433, #070e25);
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .error-container {
+      text-align: center;
+      max-width: 600px;
+      padding: 40px;
+    }
+
+    .error-code {
+      font-size: 120px;
+      font-weight: 700;
+      letter-spacing: 6px;
+      opacity: 0.15;
+    }
+
+    .error-title {
+      font-size: 36px;
+      margin: 10px 0 16px;
+    }
+
+    .error-text {
+      font-size: 16px;
+      opacity: 0.85;
+      margin-bottom: 30px;
+    }
+
+    .error-actions {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      padding: 12px 26px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .btn-primary {
+      background: #ffffff;
+      color: #0a1433;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      border: 1px solid rgba(255,255,255,0.3);
+      color: #ffffff;
+    }
+
+    .btn-outline:hover {
+      background: rgba(255,255,255,0.1);
+    }
+
+    @media (max-width: 600px) {
+      .error-code {
+        font-size: 90px;
+      }
+
+      .error-title {
+        font-size: 28px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="error-container">
+    <div class="error-code">404</div>
+    <h1 class="error-title">Page Not Found</h1>
+    <p class="error-text">
+      Sorry, the page you’re looking for doesn’t exist or has been moved.
+    </p>
+
+    <div class="error-actions">
+      <a href="index.html" class="btn btn-primary">Go to Home</a>
+   
+    </div>
+  </div>
+
+</body>
+</html>
